@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperTwin Scanner</title>
+<meta name="description" content="Scan and translate documents on your device. Escanea y traduce documentos en tu dispositivo.">
+<link rel="icon" href="images/icon.png">
+<style>
+  :root { --ink: #0f172a; --soft: #475569; --paper: #fff; --line: #e2e8f0; --accent: #1d4ed8; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e2e8f0; --soft: #94a3b8; --paper: #0b1220; --line: #1e293b; --accent: #7dd3fc; } }
+  * { box-sizing: border-box; }
+  body { font: 17px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0 auto; max-width: 44rem; padding: 24px 16px 64px; color: var(--ink); background: var(--paper); }
+  header { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0; flex: 1 1 12rem; }
+  h2 { font-size: 1.3rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 1.5rem 0 0.25rem; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+  button { font: inherit; color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; cursor: pointer; }
+  .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 1.5rem; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+  .shots figcaption { font-size: 0.85rem; color: var(--soft); text-align: center; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+<img src="images/icon.png" alt="">
+<h1>PaperTwin Scanner</h1>
+<button type="button" id="switch" hidden></button>
+</header>
+<nav><a href="#privacy">Privacy · Privacidad</a><a href="#terms">Terms · Términos</a><a href="#support">Support · Soporte</a></nav>
+<section id="about">
+<div lang="es">
+<p>PaperTwin Scanner convierte la foto de un documento en un PDF limpio y lo traduce sin sacarlo de tu dispositivo. Está en preparación para App Store y Google Play: todavía no se puede descargar.</p>
+<ul>
+<li><strong>Limpia y rehace.</strong> Endereza la hoja y quita las sombras. En iPhone y iPad vuelve a escribir el texto con una fuente parecida; las líneas dudosas, los sellos y los gráficos se conservan como imagen.</li>
+<li><strong>Traduce en tu dispositivo.</strong> Español e inglés como idiomas principales; otros idiomas en versión beta.</li>
+<li><strong>Copia o traducción.</strong> Cada PDF escaneado lo dice al pie, para que no se confunda con el original.</li>
+<li><strong>Privado.</strong> Sin cuentas ni publicidad. Tus documentos no se envían a ningún servidor.</li>
+<li><strong>Descarga única.</strong> Para traducir hay que descargar una vez un modelo (desde unos 731 MB). Escanear y copiar no lo necesita.</li>
+<li><strong>Revisa siempre.</strong> El reconocimiento de texto y la traducción automática se equivocan. Las traducciones no son certificadas.</li>
+</ul>
+<div class="shots"><figure><img src="images/screenshots/es-foto.jpg" alt="Foto del documento" loading="lazy"><figcaption>Foto del documento</figcaption></figure><figure><img src="images/screenshots/es-copia.jpg" alt="Copia limpia" loading="lazy"><figcaption>Copia limpia</figcaption></figure><figure><img src="images/screenshots/es-traduccion.jpg" alt="Traducción" loading="lazy"><figcaption>Traducción</figcaption></figure></div></div>
+<div lang="en">
+<p>PaperTwin Scanner turns a photo of a document into a clean PDF and translates it without it leaving your device. It is being prepared for the App Store and Google Play: it cannot be downloaded yet.</p>
+<ul>
+<li><strong>Clean and rebuild.</strong> Straightens the page and removes shadows. On iPhone and iPad it retypes the text in a similar font; uncertain lines, stamps and graphics are kept as image.</li>
+<li><strong>Translate on your device.</strong> Spanish and English as main languages; other languages in beta.</li>
+<li><strong>Copy or translation.</strong> Every scanned PDF says so at the foot, so it is not taken for the original.</li>
+<li><strong>Private.</strong> No accounts or ads. Your documents are not sent to any server.</li>
+<li><strong>One-time download.</strong> Translating needs a model downloaded once (from about 731 MB). Scanning and copying does not.</li>
+<li><strong>Always check.</strong> Text recognition and machine translation make mistakes. Translations are not certified.</li>
+</ul>
+<div class="shots"><figure><img src="images/screenshots/en-foto.jpg" alt="Photo of the document" loading="lazy"><figcaption>Photo of the document</figcaption></figure><figure><img src="images/screenshots/en-copia.jpg" alt="Clean copy" loading="lazy"><figcaption>Clean copy</figcaption></figure><figure><img src="images/screenshots/en-traduccion.jpg" alt="Translation" loading="lazy"><figcaption>Translation</figcaption></figure></div></div>
+</section>
+<section id="privacy">
+<h2>Privacy · Privacidad</h2>
+<div lang="es">
+<p><strong>Vigente desde:</strong> 2026-11-28</p>
+<p>PaperTwin Scanner escanea, reconstruye y traduce documentos dentro de tu dispositivo.</p>
+<ul>
+<li><strong>Tus documentos no salen de tu dispositivo.</strong> No hay cuentas, publicidad ni seguimiento. La app no envía tus documentos, fotos, textos ni traducciones a ningún servidor, y nosotros no recibimos datos tuyos.</li>
+<li><strong>Descarga de modelos.</strong> La app se conecta para descargar los modelos de traducción desde <code>huggingface.co</code>, cuando tú lo pides. Ese servicio recibe, como en cualquier descarga, tu dirección IP y los datos técnicos de la conexión, y los trata según su propia política de privacidad.</li>
+<li><strong>Solo en Android: ML Kit de Google.</strong> El lector de texto es ML Kit. Procesa las imágenes en tu dispositivo y no envía a Google ni las imágenes ni el texto reconocido, pero sí le envía datos de diagnóstico y uso: datos del dispositivo y de la aplicación, un identificador de la instalación, medidas de rendimiento, configuración y tamaño de las entradas y códigos de error, cifrados en tránsito. También puede contactar con Google para recibir correcciones o modelos actualizados. Más información: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a>.</li>
+<li><strong>Cámara y fotos.</strong> La cámara se usa para fotografiar documentos. La app solo lee las fotos y archivos que eliges.</li>
+<li><strong>Almacenamiento.</strong> Los documentos guardados quedan en el espacio privado de la app. Puedes borrarlos desde la bóveda, y se eliminan al desinstalar la app. En iPhone y iPad pueden incluirse en la copia de seguridad del sistema (por ejemplo, iCloud) si la tienes activada.</li>
+<li><strong>Compartir.</strong> Un documento solo sale de la app cuando tú lo compartes o exportas, hacia donde tú elijas.</li>
+<li><strong>Menores.</strong> La app no pide datos personales a nadie, tampoco a menores.</li>
+<li><strong>Cambios.</strong> Si esta política cambia, se publicará aquí con su nueva fecha.</li>
+</ul>
+<p><strong>Contacto:</strong> chris.ai.teck@gmail.com</p>
+</div>
+<div lang="en">
+<p><strong>Effective:</strong> 2026-11-28</p>
+<p>PaperTwin Scanner scans, rebuilds and translates documents on your device.</p>
+<ul>
+<li><strong>Your documents stay on your device.</strong> There are no accounts, advertising or tracking. The app does not send your documents, photos, text or translations to any server, and we receive no data about you.</li>
+<li><strong>Model downloads.</strong> The app connects to download translation models from <code>huggingface.co</code>, when you ask for it. As with any download, that service receives your IP address and technical connection data, and handles them under its own privacy policy.</li>
+<li><strong>Android only: Google ML Kit.</strong> Text recognition uses ML Kit. It processes images on your device and sends Google neither the images nor the recognized text, but it does send diagnostic and usage data: device and app information, a per-installation identifier, performance metrics, input configuration and size, and error codes, encrypted in transit. It may also contact Google to receive fixes or updated models. More information: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a>.</li>
+<li><strong>Camera and photos.</strong> The camera is used to photograph documents. The app reads only the photos and files you choose.</li>
+<li><strong>Storage.</strong> Saved documents stay in the app's private space. You can delete them from the vault, and they are removed when you uninstall the app. On iPhone and iPad they may be included in your system backup (for example, iCloud) if you have it turned on.</li>
+<li><strong>Sharing.</strong> A document leaves the app only when you share or export it, to the destination you choose.</li>
+<li><strong>Children.</strong> The app asks no one for personal data, including children.</li>
+<li><strong>Changes.</strong> If this policy changes, the new version and date will be published here.</li>
+</ul>
+<p><strong>Contact:</strong> chris.ai.teck@gmail.com</p>
+</div>
+</section>
+<section id="terms">
+<h2>Terms · Términos</h2>
+<div lang="es">
+<p><strong>Vigentes desde:</strong> 2026-11-28</p>
+<h3>1. Aceptación</h3>
+<p>Al instalar o usar PaperTwin Scanner (la «app») aceptas estos términos. Si no estás de acuerdo, no la uses y desinstálala.</p>
+<h3>2. La app puede equivocarse</h3>
+<p>El reconocimiento de texto y la traducción automática, hechos por modelos que se ejecutan en tu dispositivo, pueden leer mal, omitir, cambiar o inventar texto, cifras, fechas, nombres o el sentido de una frase. La app hace algunas comprobaciones automáticas, que no detectan todos los errores. No se garantiza la exactitud de ningún resultado.</p>
+<h3>3. Tu revisión es obligatoria</h3>
+<p>Antes de usar un resultado, compáralo con el original. Tú decides cómo usarlo y respondes de esa decisión.</p>
+<h3>4. No es un documento oficial</h3>
+<ul>
+<li>Las traducciones <strong>no son certificadas</strong> y no sirven para trámites que exijan una traducción oficial o jurada.</li>
+<li>Una copia o traducción hecha con la app <strong>no sustituye al original</strong> ni tiene validez legal.</li>
+<li>Los PDF escaneados llevan al pie una leyenda de copia o de traducción. No la quites ni la ocultes.</li>
+<li>Está prohibido usar la app para falsificar o alterar documentos, presentar un resultado como original o certificado, suplantar a una persona o cometer cualquier acto ilícito.</li>
+</ul>
+<h3>5. Tus documentos</h3>
+<p>Procesa solo documentos que tengas derecho a copiar y traducir. Siguen siendo tuyos o de su titular; no los recibimos. La <a href="https://christeck-ai.github.io/PaperTwin/#privacy">política de privacidad</a> explica qué datos intervienen.</p>
+<h3>6. Modelos de terceros</h3>
+<p>Los modelos de traducción se descargan aparte y se rigen por sus licencias: LFM2.5-1.2B-Instruct, de Liquid AI, bajo la LFM Open License v1.0, y Gemma 4 E2B, de Google, bajo Apache 2.0.</p>
+<h3>7. Sin asesoría profesional</h3>
+<p>La app no da asesoría legal, médica, financiera ni de ningún otro tipo profesional.</p>
+<h3>8. Garantías y responsabilidad</h3>
+<p>La app se ofrece «tal cual». En la medida en que la ley lo permita, no se ofrecen garantías y el responsable no responde de daños ni pérdidas derivados de usarla, de no poder usarla o de confiar en sus resultados. Nada de esto limita los derechos que la ley te reconoce como consumidor.</p>
+<h3>9. Cambios y contacto</h3>
+<p>Si estos términos cambian, se publicarán aquí con su nueva fecha. Contacto: chris.ai.teck@gmail.com</p>
+</div>
+<div lang="en">
+<p><strong>Effective:</strong> 2026-11-28</p>
+<h3>1. Acceptance</h3>
+<p>By installing or using PaperTwin Scanner (the "app") you accept these terms. If you disagree, do not use it and uninstall it.</p>
+<h3>2. The app can be wrong</h3>
+<p>Text recognition and machine translation, run by models on your device, may misread, omit, change or invent text, figures, dates, names or the meaning of a sentence. The app runs some automatic checks, which do not catch every error. No result is guaranteed to be accurate.</p>
+<h3>3. You must review the output</h3>
+<p>Compare any result with the original before using it. You decide how to use it and are responsible for that decision.</p>
+<h3>4. It is not an official document</h3>
+<ul>
+<li>Translations are <strong>not certified</strong> and are not valid where an official or sworn translation is required.</li>
+<li>A copy or translation made with the app <strong>does not replace the original</strong> and has no legal standing.</li>
+<li>Scanned PDFs carry a footer saying they are a copy or a translation. Do not remove or hide it.</li>
+<li>Using the app to forge or alter documents, to pass a result off as an original or certified document, to impersonate someone or to do anything unlawful is forbidden.</li>
+</ul>
+<h3>5. Your documents</h3>
+<p>Only process documents you have the right to copy and translate. They remain yours or their owner's; we do not receive them. The <a href="https://christeck-ai.github.io/PaperTwin/#privacy">privacy policy</a> explains which data is involved.</p>
+<h3>6. Third-party models</h3>
+<p>Translation models are downloaded separately and are governed by their own licences: LFM2.5-1.2B-Instruct by Liquid AI under the LFM Open License v1.0, and Gemma 4 E2B by Google under Apache 2.0.</p>
+<h3>7. No professional advice</h3>
+<p>The app gives no legal, medical, financial or other professional advice.</p>
+<h3>8. Warranties and liability</h3>
+<p>The app is provided "as is". To the extent the law allows, no warranties are given and the publisher is not liable for damages or losses arising from using it, being unable to use it, or relying on its results. Nothing here limits your statutory rights as a consumer.</p>
+<h3>9. Changes and contact</h3>
+<p>If these terms change, the new version and date will be published here. Contact: chris.ai.teck@gmail.com</p>
+</div>
+</section>
+<section id="support">
+<h2>Support · Soporte</h2>
+<div lang="es"><p>Dudas o problemas: <a href="mailto:chris.ai.teck@gmail.com">chris.ai.teck@gmail.com</a>. No adjuntes documentos privados.</p></div>
+<div lang="en"><p>Questions or problems: <a href="mailto:chris.ai.teck@gmail.com">chris.ai.teck@gmail.com</a>. Do not attach private documents.</p></div>
+</section>
+<script>
+  // One language at a time; without JavaScript both stay visible.
+  (function () {
+    var button = document.getElementById('switch');
+    function show(lang) {
+      document.querySelectorAll('div[lang]').forEach(function (block) { block.hidden = block.lang !== lang; });
+      document.documentElement.lang = lang;
+      button.textContent = lang === 'es' ? 'English' : 'Espa\u00f1ol';
+      button.onclick = function () { show(lang === 'es' ? 'en' : 'es'); };
+      button.hidden = false;
+    }
+    var asked = new URLSearchParams(location.search).get('lang');
+    show(asked === 'es' || asked === 'en' ? asked : (navigator.language || '').indexOf('es') === 0 ? 'es' : 'en');
+  })();
+</script>
+</body>
+</html>
