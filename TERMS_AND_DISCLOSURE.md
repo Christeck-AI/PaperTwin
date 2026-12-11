@@ -4,7 +4,7 @@
 
 ## Español
 
-**Vigentes desde:** 2026-11-28
+**Vigentes desde:** 2026-12-10
 
 ### 1. Aceptación
 
@@ -22,7 +22,7 @@ Antes de usar un resultado, compáralo con el original. Tú decides cómo usarlo
 
 - Las traducciones **no son certificadas** y no sirven para trámites que exijan una traducción oficial o jurada.
 - Una copia o traducción hecha con la app **no sustituye al original** ni tiene validez legal.
-- Los PDF escaneados llevan al pie una leyenda de copia o de traducción. No la quites ni la ocultes.
+- El PDF que crea la app es un documento nuevo, sin los sellos ni las firmas del original. No se los añadas para hacerlo pasar por el original.
 - Está prohibido usar la app para falsificar o alterar documentos, presentar un resultado como original o certificado, suplantar a una persona o cometer cualquier acto ilícito.
 
 ### 5. Tus documentos
@@ -47,7 +47,7 @@ Si estos términos cambian, se publicarán aquí con su nueva fecha. Contacto: c
 
 ## English
 
-**Effective:** 2026-11-28
+**Effective:** 2026-12-10
 
 ### 1. Acceptance
 
@@ -65,7 +65,7 @@ Compare any result with the original before using it. You decide how to use it a
 
 - Translations are **not certified** and are not valid where an official or sworn translation is required.
 - A copy or translation made with the app **does not replace the original** and has no legal standing.
-- Scanned PDFs carry a footer saying they are a copy or a translation. Do not remove or hide it.
+- The PDF the app creates is a new document, without the original's seals or signatures. Do not add them to pass it off as the original.
 - Using the app to forge or alter documents, to pass a result off as an original or certified document, to impersonate someone or to do anything unlawful is forbidden.
 
 ### 5. Your documents

@@ -12,22 +12,22 @@ Este repositorio solo aloja el sitio web público y los avisos legales de la app
 
 ## Español
 
-PaperTwin Scanner convierte la foto de un documento en un PDF limpio y lo traduce sin sacarlo de tu dispositivo. Está en preparación para App Store y Google Play: todavía no se puede descargar.
+PaperTwin Scanner lee la foto de un documento y crea su gemelo: un PDF nuevo y limpio, parecido al original, en el mismo idioma o traducido, sin sacarlo de tu dispositivo. Disponible en la App Store; la versión de Android está en pruebas.
 
-- **Limpia y rehace.** Endereza la hoja y quita las sombras. En iPhone y iPad vuelve a escribir el texto con una fuente parecida; las líneas dudosas, los sellos y los gráficos se conservan como imagen.
+- **Escanea y recrea.** Lee el texto y escribe el documento de nuevo en una hoja blanca, respetando su orden y columnas. No copia sellos, firmas, logotipos ni imágenes.
 - **Traduce en tu dispositivo.** Español e inglés como idiomas principales; otros idiomas en versión beta.
-- **Copia o traducción.** Cada PDF escaneado lo dice al pie, para que no se confunda con el original.
+- **No es el original.** La hoja es un documento nuevo; compárala siempre con el original.
 - **Privado.** Sin cuentas ni publicidad. Tus documentos no se envían a ningún servidor.
-- **Descarga única.** Para traducir hay que descargar una vez un modelo (desde unos 731 MB). Escanear y copiar no lo necesita.
+- **Descarga única.** Para traducir hay que descargar una vez un modelo (desde unos 731 MB). Recrear un documento en el mismo idioma no lo necesita.
 - **Revisa siempre.** El reconocimiento de texto y la traducción automática se equivocan. Las traducciones no son certificadas.
 
 ## English
 
-PaperTwin Scanner turns a photo of a document into a clean PDF and translates it without it leaving your device. It is being prepared for the App Store and Google Play: it cannot be downloaded yet.
+PaperTwin Scanner reads a photo of a document and creates its twin: a new, clean PDF that looks like the original, in the same language or translated, without leaving your device. Available on the App Store; the Android version is in testing.
 
-- **Clean and rebuild.** Straightens the page and removes shadows. On iPhone and iPad it retypes the text in a similar font; uncertain lines, stamps and graphics are kept as image.
+- **Scan and recreate.** Reads the text and writes the document again on a white page, keeping its order and columns. Seals, signatures, logos and images are not copied.
 - **Translate on your device.** Spanish and English as main languages; other languages in beta.
-- **Copy or translation.** Every scanned PDF says so at the foot, so it is not taken for the original.
+- **Not the original.** The page is a new document; always compare it with the original.
 - **Private.** No accounts or ads. Your documents are not sent to any server.
-- **One-time download.** Translating needs a model downloaded once (from about 731 MB). Scanning and copying does not.
+- **One-time download.** Translating needs a model downloaded once (from about 731 MB). Recreating a document in the same language does not.
 - **Always check.** Text recognition and machine translation make mistakes. Translations are not certified.
